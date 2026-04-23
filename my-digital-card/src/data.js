@@ -1,16 +1,19 @@
 export const profileData = {
-  name: "Bhavyang Mehta",
-  role: "Founder & Director",
-  company: "HazeCraft Tech",
-  bio: "Delivering enterprise-grade cloud architecture and automation solutions to elevate your business infrastructure.",
-  // Professional headshot placeholder
-  avatarUrl: "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80", 
-  // High-end dark abstract tech background
-  backgroundUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80", 
+  name: "Chirag Patel",
+  role: "Professional Title", // e.g., "IT Specialist", "Consultant", etc.
+  company: "Company Name", 
+  bio: "Enter the brief description of Chirag's services, his expertise, and what he offers to clients here.",
+  
+  // Replace with a link to Chirag's actual headshot/logo
+  avatarUrl: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80", 
+  
+  // Replace with a background that fits his brand (currently a clean, modern workspace)
+  backgroundUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80", 
+  
   links: [
-    { id: 1, title: "Schedule Consultation", url: "#", iconKey: "calendar" },
-    { id: 2, title: "View Cloud Services", url: "#", iconKey: "cloud" },
-    { id: 3, title: "Contact", url: "#", iconKey: "mail" }
+    { id: 1, title: "Service Link 1", url: "https://chiragpatelsite.netlify.app/service-1", iconKey: "cloud" },
+    { id: 2, title: "Service Link 2", url: "https://chiragpatelsite.netlify.app/service-2", iconKey: "calendar" },
+    { id: 3, title: "Contact Chirag", url: "mailto:someone@example.com", iconKey: "mail" }
   ],
   socials: [
     { id: 1, name: "LinkedIn", url: "#", iconKey: "linkedin" },
