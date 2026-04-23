@@ -1,22 +1,29 @@
 export const profileData = {
   name: "Chirag Patel",
-  role: "Professional Title", // e.g., "IT Specialist", "Consultant", etc.
-  company: "Company Name", 
-  bio: "Enter the brief description of Chirag's services, his expertise, and what he offers to clients here.",
+  role: "Independent Broker",
+  company: "Insurance & Wealth Management",
+  bio: "Providing customized insurance solutions and strategic investment planning to secure your family's financial future.",
   
-  // Replace with a link to Chirag's actual headshot/logo
+  // Professional headshot placeholder
   avatarUrl: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=80", 
   
-  // Replace with a background that fits his brand (currently a clean, modern workspace)
-  backgroundUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80", 
+  // A modern, bright architectural background (communicates stability and wealth)
+  backgroundUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80", 
   
-  links: [
-    { id: 1, title: "Service Link 1", url: "https://chiragpatelsite.netlify.app/service-1", iconKey: "cloud" },
-    { id: 2, title: "Service Link 2", url: "https://chiragpatelsite.netlify.app/service-2", iconKey: "calendar" },
-    { id: 3, title: "Contact Chirag", url: "mailto:someone@example.com", iconKey: "mail" }
+  services: [
+    { id: 1, title: "Life Insurance", desc: "Term, Whole, and Universal life policies to protect your loved ones.", iconKey: "shield" },
+    { id: 2, title: "Investment Planning", desc: "Strategic portfolio management for long-term wealth generation.", iconKey: "trending" },
+    { id: 3, title: "Retirement Strategy", desc: "RRSPs, TFSAs, and annuities to ensure a comfortable retirement.", iconKey: "piechart" },
+    { id: 4, title: "Health & Disability", desc: "Critical illness and disability coverage for peace of mind.", iconKey: "heart" }
   ],
+  
+  contact: {
+    phone: "+1 (555) 123-4567",
+    email: "chirag@example.com",
+    address: "123 Financial District, Suite 400"
+  },
+
   socials: [
-    { id: 1, name: "LinkedIn", url: "#", iconKey: "linkedin" },
-    { id: 2, name: "GitHub", url: "#", iconKey: "github" }
+    { id: 1, name: "LinkedIn", url: "#", iconKey: "linkedin" }
   ]
 };
